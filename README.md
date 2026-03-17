@@ -1,4 +1,4 @@
-<h1 align="center">👋 Hey there, I'm <span style="color:#5D4EF7;">Baliram Rathod</span></h1>
+<h1 align="center">👋 Hey there, I'm <span style="color:#5D4EF7;">Trupti Gangurde</span></h1>
 <h3 align="center">🚀 Aspiring Java Full Stack Developer | AI & Automation Enthusiast</h3>
 
 <p align="center">
@@ -14,7 +14,7 @@
 - 🤝 Open to collaborating on **AI, Automation, and Open Source Projects**  
 - 🧠 Passionate about building **smart tools and voice assistants**  
 - 💬 Ask me about **Python, Java, APIs, or building web apps**  
-- 📫 Reach me at: **baliramrathodofficial@gmail.com**  
+- 📫 Reach me at: **truptigangurde52@gmail.com**  
 - ⚡ Fun fact: I love creating **projects that simplify everyday life**
 
 ---
@@ -34,14 +34,14 @@
 
 ### 📈 GitHub Insights  
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=baliram072x&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10" height="160" />
-  <img src="https://streak-stats.demolab.com?user=baliram072x&theme=tokyonight&hide_border=true&border_radius=10" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api?username=truptigangurde52-dev&show_icons=true&theme=tokyonight&hide_border=true&border_radius=10" height="160" />
+  <img src="https://streak-stats.demolab.com?user=truptigangurde52-dev&theme=tokyonight&hide_border=true&border_radius=10" height="160" />
 </p>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=baliram072x&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=truptigangurde52-dev&layout=compact&theme=tokyonight&hide_border=true&border_radius=10" height="150" />
 </p>
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Baliram072X&theme=tokyonight&no-frame=true&margin-w=10" />
+  <img src="https://github-profile-trophy.vercel.app/?username=truptigangurde52-dev&theme=tokyonight&no-frame=true&margin-w=10" />
 </p>
 
 ---
@@ -56,16 +56,16 @@
 
 ### 🌎 Connect With Me  
 <p align="center">
-  <a href="https://www.linkedin.com/in/baliram-rathod-4a1467360/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:baliramrathod0008@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://x.com/baliram_072x" target="_blank"><img src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white" /></a>
+  <a href="#" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:truptigangurde52@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="#" target="_blank"><img src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white" /></a>
 </p>
 
 ---
 
 ### 👀 Visitor Count  
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Baliram072X&label=Profile%20Views&color=5D4EF7&style=flat-square" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=truptigangurde52-dev&label=Profile%20Views&color=5D4EF7&style=flat-square" alt="profile views" />
 </p>
 
 ---
